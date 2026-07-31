@@ -3,6 +3,17 @@
 ## Overview
 Desktop tool for researchers analysing bibliographic datasets (Excel, CSV, or ODS). Upload a table, review an overview dashboard, explore counts and trends from a sidebar, build a co-author network, and export results to PDF, Excel, PNG, or edge CSV.
 
+## Project description
+Publication Analyser turns raw bibliographic exports into clear, teachable insights—without a steep learning curve or a stack of specialist tools.
+
+Researchers, students, and supervisors often spend hours in spreadsheets counting authors, pivoting by year or venue, checking DOI coverage, and still never reach a co-author network. This desktop app closes that gap: load a Web of Science–style table, explore an overview dashboard, and move through focused analyses from a sidebar—publications, types, sources, trends, rankings, collaboration metrics, and an interactive co-author graph.
+
+Built for small- to medium-scale corpora (typically on the order of one to a few thousand records), it is well suited to coursework, thesis scoping, and exploratory bibliometrics. What used to take an afternoon of careful Excel work—and a network that was often skipped—becomes a short interactive session, with exports ready for reports (PDF, Excel, network PNG, edge CSV).
+
+![Publication Analyser co-author network view](./image/coauthor-network-showcase.png)
+
+*Co-author network view: top collaborators as a weighted graph, with a side table of author pairs and year-filter / Top-N controls.*
+
 ## Features
 - Clean workspace shell: top bar, analysis sidebar, contextual year filter
 - Overview dashboard after upload (KPIs + year chart)
