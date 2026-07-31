@@ -1,0 +1,12 @@
+target-version = "py310"
+line-length = 100
+
+[lint]
+select = ["E", "F", "I", "W"]
+ignore = [
+  "E501", # line length handled softly for existing academic/UI strings
+]
+
+[lint.per-file-ignores]
+"app.py" = ["E402", "F403", "F405", "I001"]
+"tests/*" = ["I001"]

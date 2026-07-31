@@ -1,0 +1,6 @@
+# Keep dependency files as UTF-8 (Windows editors sometimes rewrite as UTF-16).
+requirements.txt text eol=lf encoding=utf-8
+requirements-dev.txt text eol=lf encoding=utf-8
+*.py text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf

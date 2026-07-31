@@ -72,7 +72,7 @@ source .venv/bin/activate
 
 ### 3. Install dependencies
 ```bash
-pip install -r requirements.txt
+pip install -r requirements.txt -r requirements-dev.txt
 ```
 
 ### 4. Run the application
@@ -80,10 +80,23 @@ pip install -r requirements.txt
 python app.py
 ```
 
-### 5. Run tests
+### 5. Run tests, coverage, and lint
 ```bash
-pytest
+pytest --cov
+ruff check .
+pip-audit -r requirements.txt
 ```
+
+Coverage is enforced at **≥ 75%** for core modules (`analysis`, `data_io`, `export_reports`, `network`, `pages`). The Tk UI module `app.py` is excluded from the coverage gate.
+
+## Continuous integration
+GitHub Actions (`.github/workflows/ci.yml`) runs on pushes and pull requests to `main`/`master`:
+
+- **Lint** — Ruff
+- **Tests** — pytest + coverage on Python 3.10 and 3.12
+- **Security** — `pip-audit` on runtime dependencies; Dependency Review on pull requests
+
+Dependabot (`.github/dependabot.yml`) opens weekly PRs for pip and GitHub Actions updates.
 
 ## Usage
 1. Launch the app — you see a focused welcome screen with Upload.
