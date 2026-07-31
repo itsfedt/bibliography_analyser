@@ -1,0 +1,15 @@
+ISSN,Publication Type,Article Title,Source Title,Authors,Document Type,Author Keywords,Keywords Plus,Publication Year,Number of Pages,DOI,Source
+0000-1111,Journal Article,"Random article title 
+given by the authors",Given title by the source ,"Adam L., John H.",Article,"Random, Nothing",Fabricated Title,1234,123,00.1111/2222222,Made Up
+0000-2222,Book,"Another random title 
+given by authors",Another given title by source,Eve L.; Mary H.,Book,Another; Keywords ,Fabricated Title,1111,234,11.2222/3333333,Made Up
+0000-3333,Dissertation,Titel,Titellos,M. Mustermann,D,Keine,Mehr Titel,2222,345,33.4444/5555555,Quelle
+0000-4444,Journal Article,"A Journal article about 
+anything you wish it to be",Given title by the source ,"Adam L., John H.",Article,"Nothing, Another",Fabricated Title,3333,456,00.1111/2222223,Made Up
+0000-5555,Book,This book is about you if you wish it to be,Another Title by Source,Eve L.; Mary H.,Book,Keywords; Keine,Fabricated Title,4444,567,11.2222/3333334,Made Up
+0000-6666,Dissertation,Titel,Titellos,M. Mustermann,D,Random,Mehr Titel,5555,678,33.4444/5555556,Quelle
+0000-7777,Journal Article,"Random article title 
+given by the authors",Given title by the source ,"Adam L., John H.",Article,"Random, Nothing",Fabricated Title,6666,789,00.1111/2222223,Made Up
+0000-8888,Book,"Another random title
+ given by authors",Another given title by source,Eve L.; Mary H.,Book,Another; Keywords ,Fabricated Title,7777,900,11.2222/3333334,Made Up
+0000-9999,Dissertation,Titel,Titellos,M. Mustermann,D,Keine,Mehr Titel,8888,1011,33.4444/5555556,Quelle
